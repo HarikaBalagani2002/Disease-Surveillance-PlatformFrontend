@@ -1,0 +1,104 @@
+/* Header shell */
+.header{ background:var(--card); border-bottom:1px solid var(--sand-200); }
+.header-row{ display:flex; align-items:center; justify-content:space-between; min-height:60px; }
+
+/* Brand */
+.brand-link{ display:flex; align-items:center; gap:10px; text-decoration:none; }
+.brand-mark{
+  width:26px; height:26px; border-radius:7px;
+  background:linear-gradient(135deg,var(--plum-500),var(--teal-600));
+  box-shadow:var(--shadow-1);
+}
+.brand-text{ color:var(--ink-900); font-weight:800; letter-spacing:-0.2px; }
+
+/* Nav links (bordered pills) */
+.nav{ display:flex; align-items:center; gap:12px; }
+
+/* Base pill */
+.nav .nav-link{
+  display:inline-block;
+  padding:8px 12px;
+  border-radius:999px;
+  border:1px solid var(--sand-200);
+  background:var(--card);
+  color:var(--ink-700);
+  text-decoration:none;
+  box-shadow:var(--shadow-1);
+  transition:background .15s ease, box-shadow .15s ease, color .15s ease;
+}
+.nav .nav-link:hover{
+  background:#f9f7f3;
+  box-shadow:0 2px 8px rgba(16,24,40,.08);
+  text-decoration:none;
+}
+/* Active state for current route */
+.nav .nav-link.active{
+  border-color: var(--teal-600);
+  box-shadow: 0 0 0 3px rgba(15,157,145,.15);
+  color: var(--ink-900);
+}
+
+/* User area with subtle divider on wide screens */
+.user-wrap{ display:flex; align-items:center; gap:10px; }
+@media (min-width: 960px){
+  .user-wrap{
+    padding-left:12px;
+    margin-left:2px;
+    border-left:1px solid var(--sand-200);
+  }
+}
+
+/* Compact, balanced chip */
+.user-chip{
+  display:flex; align-items:center; gap:8px;
+  padding:6px 10px;
+  border:1px solid var(--sand-200);
+  border-radius:999px;
+  background:var(--card);
+  box-shadow:var(--shadow-1);
+  transition: background .15s ease, box-shadow .15s ease;
+}
+.user-chip:hover{
+  background:#f9f7f3;
+  box-shadow:0 2px 8px rgba(16,24,40,.08);
+}
+
+/* 32px avatar for crisp initial */
+.user-avatar{
+  width:32px; height:32px; border-radius:50%;
+  background:var(--teal-600);
+  color:#fff; font-weight:800; font-size:14px; line-height:1;
+  display:inline-flex; align-items:center; justify-content:center;
+  text-transform:uppercase;
+}
+.user-avatar.admin{ background:#8D6E00; }
+.user-avatar.user{ background:var(--teal-600); }
+
+/* Name + role stacked tightly */
+.user-meta{ display:flex; flex-direction:column; line-height:1.1; max-width:160px; }
+.user-name{
+  font-size:13px; color:var(--ink-900); font-weight:700;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.user-role-badge{ font-size:11px; color:var(--muted-500); font-weight:600; }
+
+/* Logout button (subtle pill) */
+.btn-ghost{
+  border:1px solid var(--sand-200);
+  background:var(--card);
+  padding:8px 12px;
+  border-radius:999px;
+  cursor:pointer;
+  color:var(--ink-700);
+  box-shadow:var(--shadow-1);
+  transition:background .15s ease, box-shadow .15s ease;
+}
+.btn-ghost:hover{ background:#f4f1ea; box-shadow:0 2px 8px rgba(16,24,40,.08); }
+
+/* Final enforcement (in case older styles exist) */
+header.header .user-chip .user-avatar{
+  width:32px !important;
+  height:32px !important;
+  font-size:14px !important;
+  line-height:32px;
+}

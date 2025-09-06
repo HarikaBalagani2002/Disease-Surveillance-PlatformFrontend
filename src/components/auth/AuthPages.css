@@ -1,0 +1,66 @@
+/* Hero remains blue per your preference; you can swap to teal later */
+.legacy-hero{
+  background:linear-gradient(135deg,#4b74d4,#3a5edb);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,0.15);
+}
+.legacy-hero-inner{ max-width:1100px; margin:0 auto; padding:22px 20px; position:relative; }
+.legacy-hero h1{ margin:0; font-size:20px; font-weight:600; letter-spacing:.2px; }
+.legacy-hero-inner:after{
+  content:''; position:absolute; left:0; right:0; bottom:-1px; height:1px;
+  background:linear-gradient(90deg,transparent,rgba(0,0,0,.06),transparent);
+}
+
+.auth-page.legacy{ min-height:100vh; background:var(--sand-50); }
+.legacy-auth-center{ display:flex; align-items:flex-start; justify-content:center; padding:28px 16px 56px; }
+
+.legacy-auth-card{
+  width:100%; max-width:560px;
+  background:var(--card); border:1px solid var(--sand-200); border-radius:12px;
+  box-shadow:var(--shadow-2); padding:26px;
+}
+
+/* Tabs */
+.legacy-tabs{
+  display:flex; gap:8px; border:1px solid var(--sand-200);
+  padding:4px; margin-bottom:16px; border-radius:10px; background:rgba(250,247,242,.5);
+}
+.legacy-tab{
+  border:none; background:transparent; padding:10px 14px; color:var(--muted-500);
+  font-weight:800; cursor:pointer; border-radius:8px;
+}
+.legacy-tab.active{ background:#fff; color:var(--ink-900); box-shadow:var(--shadow-1); }
+
+/* Error */
+.legacy-error{
+  background:#FFF4F4; border:1px solid #F7D7D7; color:#C03221;
+  padding:10px 12px; border-radius:8px; margin-bottom:12px; font-size:14px;
+}
+
+/* Form */
+.legacy-form{ display:flex; flex-direction:column; gap:14px; }
+.form-group label{ font-size:14px; color:#1F2937; font-weight:600; margin-bottom:6px; display:block; }
+.form-group input{
+  width:100%; padding:12px 14px; border:1px solid var(--sand-200); border-radius:10px; background:#fff;
+  font-size:16px; transition:border-color .2s, box-shadow .2s; box-shadow:var(--shadow-1);
+}
+.form-group input:focus{ outline:none; border-color:var(--teal-600); box-shadow:var(--ring); }
+
+/* Button */
+.legacy-submit{
+  width:100%; padding:12px 16px; border:none; border-radius:10px;
+  background:linear-gradient(135deg,var(--teal-600),var(--teal-700));
+  color:#fff; font-weight:800; font-size:16px; cursor:pointer;
+  box-shadow:0 8px 18px rgba(15,157,145,.22);
+  transition:filter .15s, transform .05s;
+}
+.legacy-submit:hover{ filter:brightness(.98); }
+.legacy-submit:active{ transform:translateY(1px); }
+.legacy-submit:disabled{ opacity:.7; cursor:not-allowed; }
+
+/* Defensive: ensure any old right panel is hidden */
+.auth-features-section, .right-panel, .features-column{ display:none !important; }
+
+@media (max-width:480px){
+  .legacy-auth-card{ padding:22px; }
+}
